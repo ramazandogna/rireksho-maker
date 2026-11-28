@@ -37,6 +37,7 @@ useHead(() => ({
     <footer class="border-t border-hair py-6 text-sm text-ink-soft" lang="en">
       <div class="shell flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
         <p>Made by <a href="https://github.com/ramazandogna" rel="noopener" target="_blank" class="font-medium text-primary underline-offset-2 hover:underline">Ramazan Dogan</a></p>
+        <p class="flex gap-4"><NuxtLink :to="localePath('/privacy')" class="hover:text-primary">Privacy</NuxtLink><NuxtLink :to="localePath('/terms')" class="hover:text-primary">Terms</NuxtLink></p>
         <p>Issues &amp; suggestions: doganrmzn40[ @ ]gmail[ . ]com</p>
       </div>
     </footer>
