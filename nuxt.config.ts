@@ -34,7 +34,7 @@ export default defineNuxtConfig({
         { name: 'theme-color', content: '#191724', media: '(prefers-color-scheme: dark)' },
         { name: 'format-detection', content: 'telephone=no' },
         // Google Search Console ownership (needed for OAuth app verification).
-        ...(process.env.GOOGLE_SITE_VERIFICATION ? [{ name: 'google-site-verification', content: process.env.GOOGLE_SITE_VERIFICATION }] : []),
+        { name: 'google-site-verification', content: process.env.GOOGLE_SITE_VERIFICATION || '3Z5ik75NCMQ_pjec1OS4kxphyUpzS3AObEV-iw75ryI' },
       ],
       link: [
         { rel: 'icon', href: '/favicon.ico', sizes: '32x32' },
