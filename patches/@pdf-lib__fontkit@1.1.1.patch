@@ -1,0 +1,26 @@
+diff --git a/dist/fontkit.es.js b/dist/fontkit.es.js
+index 2711b07413d1eb095487d4fddc7273f4afc1d82b..97a8ab2714b7c00e8c746fad860de42b3cc72d3b 100644
+--- a/dist/fontkit.es.js
++++ b/dist/fontkit.es.js
+@@ -18796,7 +18796,7 @@ loca.process = function () {
+ loca.preEncode = function () {
+   if (this.version != null) return; // assume this.offsets is a sorted array
+ 
+-  this.version = this.offsets[this.offsets.length - 1] > 0xffff ? 1 : 0;
++  this.version = 1; // long offsets: short format corrupts glyphs with odd byte lengths
+ 
+   if (this.version === 0) {
+     for (var i = 0; i < this.offsets.length; i++) {
+diff --git a/dist/fontkit.umd.js b/dist/fontkit.umd.js
+index c18af0e3cfce5893cc0012cc3a4e2b69c78d4c95..959f208b14a026ad725b733ba525c97160c85d68 100644
+--- a/dist/fontkit.umd.js
++++ b/dist/fontkit.umd.js
+@@ -18799,7 +18799,7 @@
+ 	loca.preEncode = function () {
+ 	  if (this.version != null) return; // assume this.offsets is a sorted array
+ 
+-	  this.version = this.offsets[this.offsets.length - 1] > 0xffff ? 1 : 0;
++	  this.version = 1; // long offsets: short format corrupts glyphs with odd byte lengths
+ 
+ 	  if (this.version === 0) {
+ 	    for (var i = 0; i < this.offsets.length; i++) {

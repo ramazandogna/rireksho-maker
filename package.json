@@ -31,7 +31,10 @@
     "onlyBuiltDependencies": [
       "esbuild",
       "@parcel/watcher"
-    ]
+    ],
+    "patchedDependencies": {
+      "@pdf-lib/fontkit@1.1.1": "patches/@pdf-lib__fontkit@1.1.1.patch"
+    }
   },
   "engines": {
     "node": ">=22"
