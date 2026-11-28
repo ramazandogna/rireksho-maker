@@ -27,10 +27,11 @@ export default defineNuxtConfig({
 
   app: {
     head: {
-      htmlAttrs: { 'data-palette': 'rei' },
+      htmlAttrs: { 'data-palette': 'rose-pine' },
       meta: [
         { name: 'viewport', content: 'width=device-width, initial-scale=1, viewport-fit=cover' },
-        { name: 'theme-color', content: '#26667f' },
+        { name: 'theme-color', content: '#286983', media: '(prefers-color-scheme: light)' },
+        { name: 'theme-color', content: '#191724', media: '(prefers-color-scheme: dark)' },
         { name: 'format-detection', content: 'telephone=no' },
       ],
       link: [
