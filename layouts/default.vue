@@ -24,7 +24,7 @@ useHead(() => ({
           <span class="hidden text-xs font-normal text-ink-soft md:inline" lang="ja">履歴書メーカー</span>
         </NuxtLink>
         <div class="flex items-center gap-1">
-          <DataMenu />
+          <LazyDataMenu hydrate-on-interaction />
           <LocaleSwitcher />
         </div>
       </div>
