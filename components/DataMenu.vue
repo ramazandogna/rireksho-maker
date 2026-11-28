@@ -55,10 +55,10 @@ function clearAll() {
 </script>
 
 <template>
-  <div>
+  <div class="flex items-center">
     <BaseMenu :label="t('data.menu')" align="end">
       <template #trigger>
-        <span class="flex items-center gap-1.5 text-sm"><Save class="size-4" aria-hidden="true" /><span class="hidden sm:inline">{{ t('data.menu') }}</span></span>
+        <span class="flex h-5 items-center gap-1.5 text-sm leading-none"><Save class="size-4" aria-hidden="true" /><span class="hidden sm:inline">{{ t('data.menu') }}</span></span>
       </template>
       <div class="w-64 p-1">
         <p class="px-3 pb-1 pt-2 text-xs text-ink-soft">{{ t('data.autosaved') }}</p>

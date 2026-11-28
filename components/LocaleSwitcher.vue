@@ -11,7 +11,7 @@ const current = computed(() => LOCALES.find((l) => l.code === locale.value)?.nam
 <template>
   <BaseMenu :label="t('nav.language')" align="end">
     <template #trigger>
-      <span class="flex items-center gap-1.5 text-sm"><Languages class="size-4" aria-hidden="true" />{{ current }}</span>
+      <span class="flex h-5 items-center gap-1.5 text-sm leading-none"><Languages class="size-4" aria-hidden="true" />{{ current }}</span>
     </template>
     <div class="grid w-48 gap-0.5 p-1">
       <NuxtLink
