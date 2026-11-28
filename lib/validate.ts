@@ -65,6 +65,7 @@ export function validate(p: Profile, spec: DocSpec, m: Metrics): Issue[] {
   }
   const person = p.person
   const today = todayISO()
+  const nowIdx = ymIndex({ y: Number(today.slice(0, 4)), m: Number(today.slice(5, 7)) })!
   const fields = spec.kind === 'rirekisho' ? styleFields(spec.style) : new Set<string>()
 
   if (p.docDate && !parseISODate(p.docDate)) add('docDate', 'invalid')
@@ -95,6 +96,7 @@ export function validate(p: Profile, spec: DocSpec, m: Metrics): Issue[] {
       if (!s.name.trim()) return
       const a = ymIndex(s.start), e = ymIndex(s.end)
       if (a == null) add(`schools.${i}.start`, 'required')
+      else if (a > nowIdx) add(`schools.${i}.start`, 'future')
       if (s.status !== '在学中' && e == null) add(`schools.${i}.end`, 'required')
       if (a != null && e != null && e <= a) add(`schools.${i}.end`, 'order')
       if (b && a != null && a < b.y * 12 + b.m - 1) add(`schools.${i}.start`, 'order')
@@ -117,7 +119,6 @@ export function validate(p: Profile, spec: DocSpec, m: Metrics): Issue[] {
   if (person.email && !EMAIL.test(person.email)) add('person.email', 'invalid')
   if (person.contactPostal && !POSTAL.test(person.contactPostal)) add('person.contactPostal', 'invalid')
 
-  const nowIdx = ymIndex({ y: Number(today.slice(0, 4)), m: Number(today.slice(5, 7)) })!
   p.jobs.forEach((j, i) => {
     if (!j.company.trim()) return
     const a = ymIndex(j.start), e = ymIndex(j.end)

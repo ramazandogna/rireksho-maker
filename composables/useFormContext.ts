@@ -30,7 +30,12 @@ export function useFieldModel<T>(path: () => string) {
   const error = computed(() => {
     const i = issue.value
     if (!i) return undefined
-    if (i.code === 'required' && !touched.value && !ctx.showAll.value) return undefined
+    if (i.code === 'required') {
+      // Validation is debounced; never flash "required" on a field that has a value.
+      const v = model.value as unknown
+      if (typeof v === 'string' ? v.trim() : v && typeof v === 'object' && Object.values(v).every((x) => x != null)) return undefined
+      if (!touched.value && !ctx.showAll.value) return undefined
+    }
     return t(`issue.${i.code}`, { detail: i.detail ?? '' })
   })
   function blur() {
