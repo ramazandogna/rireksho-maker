@@ -33,6 +33,8 @@ export default defineNuxtConfig({
         { name: 'theme-color', content: '#286983', media: '(prefers-color-scheme: light)' },
         { name: 'theme-color', content: '#191724', media: '(prefers-color-scheme: dark)' },
         { name: 'format-detection', content: 'telephone=no' },
+        // Google Search Console ownership (needed for OAuth app verification).
+        ...(process.env.GOOGLE_SITE_VERIFICATION ? [{ name: 'google-site-verification', content: process.env.GOOGLE_SITE_VERIFICATION }] : []),
       ],
       link: [
         { rel: 'icon', href: '/favicon.ico', sizes: '32x32' },
