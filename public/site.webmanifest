@@ -1,0 +1,14 @@
+{
+  "name": "Rirekisho Maker – 履歴書メーカー",
+  "short_name": "Rirekisho",
+  "description": "Free Japanese resume (履歴書), career history (職務経歴書) and cover letter maker.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#faf4ed",
+  "theme_color": "#286983",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
