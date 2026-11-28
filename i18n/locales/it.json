@@ -303,19 +303,19 @@
   "seo": {
     "ogLocale": "it_IT",
     "home": {
-      "title": "Crea CV Giapponese Gratis (履歴書) | Rirekisho Maker",
+      "title": "Crea CV Giapponese Gratis (履歴書) {'|'} Rirekisho Maker",
       "desc": "Crea gratis un CV giapponese (履歴書), una storia professionale (職務経歴書) e una lettera di presentazione (送付状). PDF A4 standard, guida nella tua lingua."
     },
     "rirekisho": {
-      "title": "履歴書: modello di CV giapponese gratis (PDF) | Rirekisho Maker",
+      "title": "履歴書: modello di CV giapponese gratis (PDF) {'|'} Rirekisho Maker",
       "desc": "Crea online un 履歴書 giapponese standard: stile JIS, per stranieri o part-time. Ritaglio foto, supporto 和暦 e PDF A4 perfetto."
     },
     "shokumu": {
-      "title": "職務経歴書: storia professionale giapponese | Rirekisho Maker",
+      "title": "職務経歴書: storia professionale giapponese {'|'} Rirekisho Maker",
       "desc": "Scrivi il tuo 職務経歴書 (CV giapponese) passo dopo passo con frasi di esempio. Riutilizza i dati del 履歴書. PDF A4 gratuito."
     },
     "soufujo": {
-      "title": "送付状: lettera di presentazione giapponese | Rirekisho Maker",
+      "title": "送付状: lettera di presentazione giapponese {'|'} Rirekisho Maker",
       "desc": "Crea una cortese lettera di presentazione giapponese (送付状) per i tuoi documenti di candidatura, in formato commerciale standard. PDF A4 gratuito."
     }
   }

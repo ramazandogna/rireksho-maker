@@ -303,19 +303,19 @@
   "seo": {
     "ogLocale": "ko_KR",
     "home": {
-      "title": "일본 이력서 만들기 무료｜履歴書 메이커 | Rirekisho Maker",
+      "title": "일본 이력서 만들기 무료｜履歴書 메이커 {'|'} Rirekisho Maker",
       "desc": "일본 이력서(履歴書), 경력기술서(職務経歴書), 송부장(送付状)을 무료로 만드세요. 내 언어 안내와 표준 A4 PDF, 회원가입 불필요."
     },
     "rirekisho": {
-      "title": "履歴書 작성기 – 일본 이력서 양식 PDF | Rirekisho Maker",
+      "title": "履歴書 작성기 – 일본 이력서 양식 PDF {'|'} Rirekisho Maker",
       "desc": "일본 이력서 履歴書를 온라인으로 작성하세요. JIS 양식, 외국인용, 아르바이트용. 사진 자르기, 和暦 지원, 깔끔한 A4 PDF 무료."
     },
     "shokumu": {
-      "title": "職務経歴書 작성기 – 일본 경력기술서 | Rirekisho Maker",
+      "title": "職務経歴書 작성기 – 일본 경력기술서 {'|'} Rirekisho Maker",
       "desc": "일본 경력기술서 職務経歴書를 예문과 함께 단계별로 작성하세요. 履歴書 데이터를 그대로 재사용. A4 PDF 무료 다운로드."
     },
     "soufujo": {
-      "title": "送付状 작성기 – 일본 커버레터 양식 | Rirekisho Maker",
+      "title": "送付状 작성기 – 일본 커버레터 양식 {'|'} Rirekisho Maker",
       "desc": "지원 서류에 동봉하는 정중한 일본어 송부장(送付状)을 표준 비즈니스 형식으로 만드세요. A4 PDF 무료 다운로드."
     }
   }

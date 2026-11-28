@@ -1,6 +1,12 @@
 {
-  "common": { "close": "Close" },
-  "nav": { "skip": "Skip to content", "language": "Language", "breadcrumb": "Breadcrumb" },
+  "common": {
+    "close": "Close"
+  },
+  "nav": {
+    "skip": "Skip to content",
+    "language": "Language",
+    "breadcrumb": "Breadcrumb"
+  },
   "data": {
     "menu": "My data",
     "autosaved": "Saved automatically in this browser.",
@@ -20,7 +26,9 @@
     "signedIn": "Signed in.",
     "signedOut": "Signed out."
   },
-  "privacy": { "short": "Your data stays in your browser or your own Google Drive. We have no server." },
+  "privacy": {
+    "short": "Your data stays in your browser or your own Google Drive. We have no server."
+  },
   "home": {
     "h1": "Free Japanese resume maker for 履歴書, 職務経歴書 and cover letters",
     "lead": "Fill in a short form in your language. Get a correct Japanese PDF that matches the standard format.",
@@ -29,36 +37,96 @@
   },
   "how": {
     "title": "How it works",
-    "pick": { "title": "Pick a document", "text": "履歴書, 職務経歴書 or 送付状. Choose a style that fits your job." },
-    "fill": { "title": "Fill a short form", "text": "Step by step, with a hint for every field and example sentences." },
-    "download": { "title": "Download the PDF", "text": "The preview is the real PDF. Print it or send it by email." }
+    "pick": {
+      "title": "Pick a document",
+      "text": "履歴書, 職務経歴書 or 送付状. Choose a style that fits your job."
+    },
+    "fill": {
+      "title": "Fill a short form",
+      "text": "Step by step, with a hint for every field and example sentences."
+    },
+    "download": {
+      "title": "Download the PDF",
+      "text": "The preview is the real PDF. Print it or send it by email."
+    }
   },
   "feat": {
     "title": "Why Rirekisho Maker",
-    "standard": { "title": "Japanese standard", "text": "Layout after the MHLW model with Mincho font, A4, 西暦 or 和暦." },
-    "fits": { "title": "Always fits", "text": "Every box checks its length live, so nothing breaks in the PDF." },
-    "private": { "title": "Private", "text": "No account, no server. Data stays in your browser." }
+    "standard": {
+      "title": "Japanese standard",
+      "text": "Layout after the MHLW model with Mincho font, A4, 西暦 or 和暦."
+    },
+    "fits": {
+      "title": "Always fits",
+      "text": "Every box checks its length live, so nothing breaks in the PDF."
+    },
+    "private": {
+      "title": "Private",
+      "text": "No account, no server. Data stays in your browser."
+    }
   },
   "faq": {
     "title": "Questions",
-    "what": { "q": "What is a 履歴書?", "a": "A 履歴書 (rirekisho) is the standard Japanese resume form. Most companies in Japan ask for it, often together with a 職務経歴書 (career history)." },
-    "free": { "q": "Is it free?", "a": "Yes. All documents and PDF downloads are free, with no sign-up." },
-    "privacy": { "q": "Where is my data stored?", "a": "Only in your browser. You can download it as a JSON file or save it to your own Google Drive. We never receive it." },
-    "photo": { "q": "Can I add a photo?", "a": "Yes. Upload a photo and crop it to 3:4. It is printed at 30 × 40 mm, the standard size." },
-    "era": { "q": "Can I use the Japanese calendar (和暦)?", "a": "Yes. Switch between 西暦 (2025) and 和暦 (令和7) in the last step. Dates are converted automatically." },
-    "language": { "q": "Do I have to write in Japanese?", "a": "The documents are in Japanese. The app explains each field in your language and offers simple Japanese example sentences." }
+    "what": {
+      "q": "What is a 履歴書?",
+      "a": "A 履歴書 (rirekisho) is the standard Japanese resume form. Most companies in Japan ask for it, often together with a 職務経歴書 (career history)."
+    },
+    "free": {
+      "q": "Is it free?",
+      "a": "Yes. All documents and PDF downloads are free, with no sign-up."
+    },
+    "privacy": {
+      "q": "Where is my data stored?",
+      "a": "Only in your browser. You can download it as a JSON file or save it to your own Google Drive. We never receive it."
+    },
+    "photo": {
+      "q": "Can I add a photo?",
+      "a": "Yes. Upload a photo and crop it to 3:4. It is printed at 30 × 40 mm, the standard size."
+    },
+    "era": {
+      "q": "Can I use the Japanese calendar (和暦)?",
+      "a": "Yes. Switch between 西暦 (2025) and 和暦 (令和7) in the last step. Dates are converted automatically."
+    },
+    "language": {
+      "q": "Do I have to write in Japanese?",
+      "a": "The documents are in Japanese. The app explains each field in your language and offers simple Japanese example sentences."
+    }
   },
   "doc": {
-    "rirekisho": { "name": "Japanese resume", "desc": "The standard resume form for any job in Japan.", "h1": "Japanese resume", "lead": "Choose a style, fill in the steps, and download a correct A4 PDF." },
-    "shokumu": { "name": "Career history", "desc": "Your work experience in detail. Asked for most full-time jobs.", "h1": "Career history (CV)", "lead": "Describe each job and your skills. Your 履歴書 data is already filled in." },
-    "soufujo": { "name": "Cover letter", "desc": "A short business letter to send with your documents.", "h1": "Cover letter", "lead": "A polite one-page letter in standard Japanese business format." }
+    "rirekisho": {
+      "name": "Japanese resume",
+      "desc": "The standard resume form for any job in Japan.",
+      "h1": "Japanese resume",
+      "lead": "Choose a style, fill in the steps, and download a correct A4 PDF."
+    },
+    "shokumu": {
+      "name": "Career history",
+      "desc": "Your work experience in detail. Asked for most full-time jobs.",
+      "h1": "Career history (CV)",
+      "lead": "Describe each job and your skills. Your 履歴書 data is already filled in."
+    },
+    "soufujo": {
+      "name": "Cover letter",
+      "desc": "A short business letter to send with your documents.",
+      "h1": "Cover letter",
+      "lead": "A polite one-page letter in standard Japanese business format."
+    }
   },
   "style": {
     "title": "Choose a style",
     "label": "Resume style",
-    "jis": { "name": "Standard (JIS)", "when": "Use for most full-time jobs." },
-    "foreign": { "name": "For foreign applicants", "when": "Use when you need to show visa, nationality and language skills." },
-    "parttime": { "name": "Part-time (アルバイト)", "when": "Use for part-time work. One page, with working hours." }
+    "jis": {
+      "name": "Standard (JIS)",
+      "when": "Use for most full-time jobs."
+    },
+    "foreign": {
+      "name": "For foreign applicants",
+      "when": "Use when you need to show visa, nationality and language skills."
+    },
+    "parttime": {
+      "name": "Part-time (アルバイト)",
+      "when": "Use for part-time work. One page, with working hours."
+    }
   },
   "step": {
     "label": "Steps",
@@ -239,15 +307,15 @@
       "desc": "Create a Japanese resume (履歴書), career history (職務経歴書) and cover letter (送付状) for free. Standard A4 PDF, guided in your language. No sign-up."
     },
     "rirekisho": {
-      "title": "履歴書 Maker – Free Japanese Resume Template (PDF) | Rirekisho Maker",
+      "title": "履歴書 Maker – Free Japanese Resume Template (PDF) {'|'} Rirekisho Maker",
       "desc": "Make a standard Japanese 履歴書 online: JIS style, foreign-applicant style or part-time. Photo crop, 和暦 support and a pixel-perfect A4 PDF."
     },
     "shokumu": {
-      "title": "職務経歴書 Maker – Japanese Career History (CV) | Rirekisho Maker",
+      "title": "職務経歴書 Maker – Japanese Career History (CV) {'|'} Rirekisho Maker",
       "desc": "Write your 職務経歴書 (Japanese CV) step by step with example sentences. Your resume data is reused. Free A4 PDF download."
     },
     "soufujo": {
-      "title": "送付状 Maker – Japanese Cover Letter Template | Rirekisho Maker",
+      "title": "送付状 Maker – Japanese Cover Letter Template {'|'} Rirekisho Maker",
       "desc": "Create a polite Japanese cover letter (送付状) for your application documents in standard business format. Free A4 PDF."
     }
   }

@@ -303,7 +303,7 @@
   "seo": {
     "ogLocale": "tr_TR",
     "home": {
-      "title": "Japonya Özgeçmişi Hazırlama | 履歴書 Oluştur | Rirekisho Maker",
+      "title": "Japonya Özgeçmişi Hazırlama {'|'} 履歴書 Oluştur {'|'} Rirekisho Maker",
       "desc": "Ücretsiz Japon özgeçmişi (履歴書), kariyer geçmişi (職務経歴書) ve ön yazı (送付状) hazırlayın. Standart A4 PDF, kendi dilinizde rehber, kayıt yok."
     },
     "rirekisho": {

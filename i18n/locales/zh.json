@@ -303,19 +303,19 @@
   "seo": {
     "ogLocale": "zh_CN",
     "home": {
-      "title": "日本简历制作｜免费履歴書在线生成 | Rirekisho Maker",
+      "title": "日本简历制作｜免费履歴書在线生成 {'|'} Rirekisho Maker",
       "desc": "免费制作日本简历（履歴書）、工作经历书（職務経歴書）和求职信封面函（送付状）。标准 A4 PDF，母语指引，无需注册。"
     },
     "rirekisho": {
-      "title": "履歴書制作 – 免费日本简历模板（PDF）| Rirekisho Maker",
+      "title": "履歴書制作 – 免费日本简历模板（PDF）{'|'} Rirekisho Maker",
       "desc": "在线制作标准日本简历履歴書：JIS 格式、外国人格式或兼职格式。支持照片裁剪、和暦，输出精准 A4 PDF。"
     },
     "shokumu": {
-      "title": "職務経歴書制作 – 日本工作经历书 | Rirekisho Maker",
+      "title": "職務経歴書制作 – 日本工作经历书 {'|'} Rirekisho Maker",
       "desc": "参考例句，分步骤写出職務経歴書（日本工作经历书）。自动沿用简历数据，免费下载 A4 PDF。"
     },
     "soufujo": {
-      "title": "送付状制作 – 日本求职封面函模板 | Rirekisho Maker",
+      "title": "送付状制作 – 日本求职封面函模板 {'|'} Rirekisho Maker",
       "desc": "按标准商务格式制作随求职文件附上的礼貌日文封面函（送付状）。免费下载 A4 PDF。"
     }
   }
