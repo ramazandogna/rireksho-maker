@@ -1,1 +1,322 @@
-{}
+{
+  "common": {
+    "close": "关闭"
+  },
+  "nav": {
+    "skip": "跳到正文",
+    "language": "语言",
+    "breadcrumb": "面包屑导航"
+  },
+  "data": {
+    "menu": "我的数据",
+    "autosaved": "已自动保存在此浏览器中。",
+    "export": "下载我的数据（JSON）",
+    "import": "从 JSON 导入",
+    "signIn": "使用 Google 登录",
+    "driveSave": "保存到 Google 云端硬盘",
+    "driveLoad": "从 Google 云端硬盘读取",
+    "signOut": "退出登录",
+    "clear": "清除所有数据",
+    "clearConfirm": "要删除您在此浏览器中输入的所有内容吗？",
+    "cleared": "已清除所有数据。",
+    "loaded": "数据已载入。",
+    "badFile": "无法读取此文件。",
+    "driveError": "Google 云端硬盘没有响应，请重试。",
+    "driveSaved": "已保存到您的 Google 云端硬盘。",
+    "signedIn": "已登录。",
+    "signedOut": "已退出登录。"
+  },
+  "privacy": {
+    "short": "您的数据只保存在浏览器或您自己的 Google 云端硬盘中。我们没有服务器。"
+  },
+  "home": {
+    "h1": "免费日本简历生成器：履歴書、職務経歴書和送付状",
+    "lead": "用您的语言填写简单表单，即可生成符合标准格式的日文 PDF。",
+    "cta": "制作履歴書",
+    "docs": "文件"
+  },
+  "how": {
+    "title": "使用方法",
+    "pick": {
+      "title": "选择文件",
+      "text": "履歴書、職務経歴書或送付状，选择适合您工作的样式。"
+    },
+    "fill": {
+      "title": "填写简单表单",
+      "text": "分步骤填写，每个栏位都有提示和例句。"
+    },
+    "download": {
+      "title": "下载 PDF",
+      "text": "预览就是真正的 PDF。可以打印或通过邮件发送。"
+    }
+  },
+  "feat": {
+    "title": "为什么选择 Rirekisho Maker",
+    "standard": {
+      "title": "日本标准格式",
+      "text": "参照厚生劳动省范本，明朝体 A4，支持西暦或和暦。"
+    },
+    "fits": {
+      "title": "一定排得下",
+      "text": "每个栏位都会实时检查长度，PDF 不会错位。"
+    },
+    "private": {
+      "title": "保护隐私",
+      "text": "无需账号，没有服务器。数据只留在您的浏览器中。"
+    }
+  },
+  "faq": {
+    "title": "常见问题",
+    "what": {
+      "q": "什么是履歴書？",
+      "a": "履歴書（rirekisho）是日本的标准简历格式。日本大多数公司都会要求提供，通常还要加上職務経歴書（工作经历书）。"
+    },
+    "free": {
+      "q": "免费吗？",
+      "a": "是的。所有文件和 PDF 下载都免费，无需注册。"
+    },
+    "privacy": {
+      "q": "我的数据存放在哪里？",
+      "a": "只在您的浏览器中。您可以下载为 JSON 文件，或保存到自己的 Google 云端硬盘。我们不会收到您的数据。"
+    },
+    "photo": {
+      "q": "可以放照片吗？",
+      "a": "可以。上传照片并裁剪为 3:4，会按标准尺寸 30 × 40 mm 打印。"
+    },
+    "era": {
+      "q": "可以使用和暦（日本年号）吗？",
+      "a": "可以。在最后一步切换 西暦（2025）和 和暦（令和7）。日期会自动转换。"
+    },
+    "language": {
+      "q": "必须用日语填写吗？",
+      "a": "文件是日文的。应用会用您的语言说明每个栏位，并提供简单的日语例句。"
+    }
+  },
+  "doc": {
+    "rirekisho": {
+      "name": "日本简历",
+      "desc": "在日本求职通用的标准简历表格。",
+      "h1": "日本简历（履歴書）",
+      "lead": "选择样式，按步骤填写，即可下载正确的 A4 PDF。"
+    },
+    "shokumu": {
+      "name": "工作经历书",
+      "desc": "详细介绍您的工作经验。多数正式员工职位都会要求。",
+      "h1": "工作经历书（職務経歴書）",
+      "lead": "写下每份工作和您的技能。履歴書的数据已自动填入。"
+    },
+    "soufujo": {
+      "name": "求职信封面函",
+      "desc": "随申请文件一起寄送的简短商务信函。",
+      "h1": "求职信封面函（送付状）",
+      "lead": "符合日本标准商务格式的一页礼貌信函。"
+    }
+  },
+  "style": {
+    "title": "选择样式",
+    "label": "简历样式",
+    "jis": {
+      "name": "标准（JIS）",
+      "when": "适合大多数正式员工职位。"
+    },
+    "foreign": {
+      "name": "外国求职者用",
+      "when": "需要写明签证、国籍和语言能力时使用。"
+    },
+    "parttime": {
+      "name": "兼职（アルバイト）",
+      "when": "适合兼职工作。一页，含可工作时间。"
+    }
+  },
+  "step": {
+    "label": "步骤",
+    "complete": "已完成",
+    "error": "需要修改",
+    "nav": "步骤导航",
+    "back": "上一步",
+    "next": "下一步",
+    "toPreview": "预览",
+    "person": "个人信息",
+    "contact": "联系方式",
+    "photo": "照片",
+    "schools": "学历",
+    "jobs": "工作经历",
+    "licenses": "资格与技能",
+    "texts": "自我介绍与志愿动机",
+    "career": "摘要与技能",
+    "cover": "信函",
+    "preview": "预览与下载"
+  },
+  "form": {
+    "examples": "例句（点击插入，再修改）：",
+    "year": "年",
+    "month": "月",
+    "choose": "请选择…",
+    "genderBlank": "不填写",
+    "remove": "删除",
+    "addSchool": "添加学校",
+    "addJob": "添加工作",
+    "addLicense": "添加资格"
+  },
+  "fit": {
+    "lines": "行数：{used} / {max}",
+    "ok": "排得下",
+    "ng": "太长了",
+    "rows": "履历表的行数",
+    "rowsOver": "行数太多。请缩短名称或删除较早的条目。",
+    "pages": "页数"
+  },
+  "issue": {
+    "required": "必填。",
+    "invalid": "请检查格式。",
+    "order": "请检查日期：结束必须晚于开始。",
+    "overflow": "超出栏位长度（{detail}）。",
+    "glyph": "这些字符无法打印：{detail}",
+    "kana": "只能使用平假名或片假名。",
+    "future": "这个日期在未来。"
+  },
+  "f": {
+    "familyName": "姓（姓）",
+    "givenName": "名（名）",
+    "familyKana": "姓的假名（せい）",
+    "givenKana": "名的假名（めい）",
+    "birth": "出生日期",
+    "gender": "性别（选填）",
+    "nationality": "国籍（国籍）",
+    "visaStatus": "在留资格（在留資格）",
+    "visaExpiry": "在留期限",
+    "postal": "邮政编码（〒）",
+    "phone": "电话",
+    "address": "地址",
+    "addressKana": "地址（假名）",
+    "email": "电子邮箱",
+    "station": "最近的车站（最寄り駅）",
+    "commute": "通勤时间（分钟）",
+    "otherContact": "其他联系地址",
+    "schoolName": "学校名称",
+    "faculty": "学院 / 专业",
+    "enrolled": "入学",
+    "graduated": "毕业",
+    "schoolStatus": "结果",
+    "company": "公司名称",
+    "employment": "雇佣形式",
+    "department": "部门 / 职位",
+    "jobStart": "入职",
+    "jobEnd": "离职",
+    "current": "目前在职",
+    "leaveReason": "离职原因",
+    "business": "公司业务",
+    "employees": "员工人数",
+    "duties": "工作内容",
+    "licenseDate": "日期",
+    "licenseName": "执照 / 资格",
+    "specialty": "专业领域（専門分野）",
+    "languages": "语言能力（語学）",
+    "pc": "电脑技能（PCスキル）",
+    "selfPR": "自我宣传（自己PR）",
+    "motivation": "志愿动机（志望動機）",
+    "motivationJis": "志愿动机、优点、爱好（志望の動機・特技など）",
+    "days": "可工作的日期和时间",
+    "wishes": "个人希望栏（本人希望記入欄）",
+    "summary": "工作概要（職務要約）",
+    "careerSkills": "可发挥的经验与知识（活かせる経験・知識）",
+    "coverCompany": "公司名称",
+    "coverDepartment": "部门",
+    "coverRecipient": "负责人",
+    "coverBody": "信函正文",
+    "enclosures": "附件文件",
+    "docDate": "文件日期",
+    "era": "年份格式",
+    "unknown": "栏位"
+  },
+  "h": {
+    "familyName": "与在留卡一致。可用片假名。例：スミス",
+    "givenName": "与在留卡一致。例：ジョン",
+    "kana": "用平假名写读音。例：すみす",
+    "birth": "年龄会自动计算。",
+    "gender": "可以留空。",
+    "nationality": "用日语。例：アメリカ, ベトナム, ネパール",
+    "visaStatus": "与在留卡一致。",
+    "visaExpiry": "在留卡上的到期日。",
+    "postal": "7 位数字。例：160-0022",
+    "phone": "您能接听的号码。例：090-1234-5678",
+    "address": "用日语，从都道府县开始写。包括楼名和房间号。",
+    "addressKana": "用平假名写读音。数字可以省略。",
+    "email": "使用简单、正式的邮箱地址。",
+    "station": "线路和车站。例：JR山手線 新宿駅",
+    "commute": "从家到公司。例：30",
+    "otherContact": "仅在希望用其他地址联系时填写。",
+    "schools": "从高中开始写。若高中不在日本且已有大学学位，可省略高中。",
+    "schoolName": "正式名称。外国学校用片假名。例：ハノイ大学",
+    "faculty": "选填。例：経済学部 経済学科",
+    "graduated": "毕业，或预计毕业。",
+    "jobs": "所有工作，按时间从早到晚。兼职可不写。",
+    "jobsDetailed": "写明每份工作：公司做什么、您做了什么。",
+    "company": "写全称。例：株式会社サンプル",
+    "department": "选填。例：営業部 或 ホールスタッフ",
+    "business": "例：飲食店の運営, ソフトウェア開発",
+    "duties": "每行一项工作。行首加 ・",
+    "licenses": "写正式名称，并加上 取得 或 合格。",
+    "specialty": "您学过或擅长的领域。",
+    "languages": "每种语言和水平。例：英語（ネイティブ）、日本語（N2）",
+    "pc": "软件和工具。例：Word, Excel",
+    "selfPR": "用 2–4 个短句写出您的优点。",
+    "motivation": "为什么选这家公司？2–4 个短句。",
+    "days": "您可以工作的日期和时间。",
+    "wishes": "没有特别要求时，保留「貴社の規定に従います。」",
+    "summary": "用 2–3 句话概括您的经历。",
+    "careerSkills": "每行一项技能。行首加 ・",
+    "coverCompany": "公司全称。例：株式会社サンプル",
+    "coverRecipient": "只写姓名。留空则写 採用ご担当者様。",
+    "coverBody": "已填入标准的礼貌文本。",
+    "enclosures": "每行一份文件。",
+    "photo": "三个月内拍摄，纯色背景，胸部以上。裁剪比例固定为 3:4。",
+    "docDate": "您寄出或带去文件的日期。",
+    "docDateDefault": "留空则为今天（{date}）。"
+  },
+  "photo": {
+    "bad": "无法使用这张图片。请尝试 JPEG 或 PNG。",
+    "saved": "照片已保存。",
+    "frame": "照片裁剪区域。可拖动或用方向键移动。",
+    "zoom": "缩放",
+    "dragHint": "拖动照片，让脸部落在椭圆内。",
+    "use": "使用这张照片",
+    "current": "您的照片",
+    "drop": "照片",
+    "dropHint": "JPEG、PNG 或 WebP。",
+    "browse": "选择照片",
+    "tooLarge": "文件太大。"
+  },
+  "preview": {
+    "page": "第 {n} 页",
+    "fix": "请修改 {n} 项后再下载",
+    "goFix": "去修改",
+    "ready": "全部排得下，可以下载了。",
+    "download": "下载 PDF",
+    "loading": "正在生成 PDF…",
+    "failed": "无法生成 PDF。请检查网络后重试。"
+  },
+  "next": {
+    "title": "下一份文件",
+    "desc": "您的数据已自动填入。"
+  },
+  "seo": {
+    "ogLocale": "zh_CN",
+    "home": {
+      "title": "日本简历制作｜免费履歴書在线生成 | Rirekisho Maker",
+      "desc": "免费制作日本简历（履歴書）、工作经历书（職務経歴書）和求职信封面函（送付状）。标准 A4 PDF，母语指引，无需注册。"
+    },
+    "rirekisho": {
+      "title": "履歴書制作 – 免费日本简历模板（PDF）| Rirekisho Maker",
+      "desc": "在线制作标准日本简历履歴書：JIS 格式、外国人格式或兼职格式。支持照片裁剪、和暦，输出精准 A4 PDF。"
+    },
+    "shokumu": {
+      "title": "職務経歴書制作 – 日本工作经历书 | Rirekisho Maker",
+      "desc": "参考例句，分步骤写出職務経歴書（日本工作经历书）。自动沿用简历数据，免费下载 A4 PDF。"
+    },
+    "soufujo": {
+      "title": "送付状制作 – 日本求职封面函模板 | Rirekisho Maker",
+      "desc": "按标准商务格式制作随求职文件附上的礼貌日文封面函（送付状）。免费下载 A4 PDF。"
+    }
+  }
+}

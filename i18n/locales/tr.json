@@ -1,1 +1,322 @@
-{}
+{
+  "common": {
+    "close": "Kapat"
+  },
+  "nav": {
+    "skip": "İçeriğe geç",
+    "language": "Dil",
+    "breadcrumb": "Sayfa yolu"
+  },
+  "data": {
+    "menu": "Verilerim",
+    "autosaved": "Bu tarayıcıda otomatik kaydedildi.",
+    "export": "Verilerimi indir (JSON)",
+    "import": "JSON'dan yükle",
+    "signIn": "Google ile giriş yap",
+    "driveSave": "Google Drive'a kaydet",
+    "driveLoad": "Google Drive'dan yükle",
+    "signOut": "Çıkış yap",
+    "clear": "Tüm verileri sil",
+    "clearConfirm": "Bu tarayıcıda girdiğiniz her şey silinsin mi?",
+    "cleared": "Tüm veriler silindi.",
+    "loaded": "Veriler yüklendi.",
+    "badFile": "Bu dosya okunamadı.",
+    "driveError": "Google Drive yanıt vermedi. Tekrar deneyin.",
+    "driveSaved": "Google Drive'ınıza kaydedildi.",
+    "signedIn": "Giriş yapıldı.",
+    "signedOut": "Çıkış yapıldı."
+  },
+  "privacy": {
+    "short": "Verileriniz yalnızca tarayıcınızda veya kendi Google Drive'ınızda kalır. Sunucumuz yok."
+  },
+  "home": {
+    "h1": "Japonya için ücretsiz özgeçmiş hazırlayıcı: 履歴書, 職務経歴書 ve ön yazı",
+    "lead": "Kendi dilinizde kısa bir form doldurun. Standart formata uygun, doğru bir Japonca PDF alın.",
+    "cta": "履歴書 oluştur",
+    "docs": "Belgeler"
+  },
+  "how": {
+    "title": "Nasıl çalışır",
+    "pick": {
+      "title": "Belge seçin",
+      "text": "履歴書, 職務経歴書 veya 送付状. İşinize uygun bir stil seçin."
+    },
+    "fill": {
+      "title": "Kısa formu doldurun",
+      "text": "Adım adım, her alan için ipucu ve örnek cümlelerle."
+    },
+    "download": {
+      "title": "PDF'yi indirin",
+      "text": "Önizleme gerçek PDF'dir. Yazdırın ya da e-postayla gönderin."
+    }
+  },
+  "feat": {
+    "title": "Neden Rirekisho Maker",
+    "standard": {
+      "title": "Japon standardı",
+      "text": "MHLW örneğine uygun düzen, Mincho yazı tipi, A4, 西暦 veya 和暦."
+    },
+    "fits": {
+      "title": "Her zaman sığar",
+      "text": "Her kutu uzunluğunu anında kontrol eder, PDF bozulmaz."
+    },
+    "private": {
+      "title": "Gizli",
+      "text": "Hesap yok, sunucu yok. Veriler tarayıcınızda kalır."
+    }
+  },
+  "faq": {
+    "title": "Sorular",
+    "what": {
+      "q": "履歴書 nedir?",
+      "a": "履歴書 (rirekisho), Japonya'nın standart özgeçmiş formudur. Japonya'daki çoğu şirket bunu ister, genelde 職務経歴書 (kariyer geçmişi) ile birlikte."
+    },
+    "free": {
+      "q": "Ücretsiz mi?",
+      "a": "Evet. Tüm belgeler ve PDF indirmeleri ücretsizdir, kayıt gerekmez."
+    },
+    "privacy": {
+      "q": "Verilerim nerede saklanır?",
+      "a": "Yalnızca tarayıcınızda. JSON dosyası olarak indirebilir veya kendi Google Drive'ınıza kaydedebilirsiniz. Biz hiçbir şey almayız."
+    },
+    "photo": {
+      "q": "Fotoğraf ekleyebilir miyim?",
+      "a": "Evet. Fotoğraf yükleyin ve 3:4 olarak kırpın. Standart boyut olan 30 × 40 mm basılır."
+    },
+    "era": {
+      "q": "Japon takvimini (和暦) kullanabilir miyim?",
+      "a": "Evet. Son adımda 西暦 (2025) ile 和暦 (令和7) arasında geçiş yapın. Tarihler otomatik dönüştürülür."
+    },
+    "language": {
+      "q": "Japonca yazmak zorunda mıyım?",
+      "a": "Belgeler Japoncadır. Uygulama her alanı kendi dilinizde açıklar ve basit Japonca örnek cümleler sunar."
+    }
+  },
+  "doc": {
+    "rirekisho": {
+      "name": "Japon özgeçmişi",
+      "desc": "Japonya'daki her iş için standart özgeçmiş formu.",
+      "h1": "Japon özgeçmişi (履歴書)",
+      "lead": "Bir stil seçin, adımları doldurun ve doğru bir A4 PDF indirin."
+    },
+    "shokumu": {
+      "name": "Kariyer geçmişi",
+      "desc": "İş deneyiminizin ayrıntılı anlatımı. Çoğu tam zamanlı işte istenir.",
+      "h1": "Kariyer geçmişi (職務経歴書)",
+      "lead": "Her işi ve becerilerinizi anlatın. 履歴書 verileriniz zaten dolu."
+    },
+    "soufujo": {
+      "name": "Ön yazı",
+      "desc": "Belgelerinizle birlikte gönderilen kısa bir iş mektubu.",
+      "h1": "Ön yazı (送付状)",
+      "lead": "Standart Japon iş formatında kibar, tek sayfalık bir mektup."
+    }
+  },
+  "style": {
+    "title": "Stil seçin",
+    "label": "Özgeçmiş stili",
+    "jis": {
+      "name": "Standart (JIS)",
+      "when": "Çoğu tam zamanlı iş için kullanın."
+    },
+    "foreign": {
+      "name": "Yabancı adaylar için",
+      "when": "Vize, uyruk ve dil becerilerini göstermeniz gerekiyorsa kullanın."
+    },
+    "parttime": {
+      "name": "Yarı zamanlı (アルバイト)",
+      "when": "Yarı zamanlı işler için. Tek sayfa, çalışma saatleriyle."
+    }
+  },
+  "step": {
+    "label": "Adımlar",
+    "complete": "tamam",
+    "error": "düzeltilmeli",
+    "nav": "Adım gezintisi",
+    "back": "Geri",
+    "next": "İleri",
+    "toPreview": "Önizleme",
+    "person": "Sizin hakkınızda",
+    "contact": "İletişim",
+    "photo": "Fotoğraf",
+    "schools": "Eğitim",
+    "jobs": "İş geçmişi",
+    "licenses": "Belgeler ve beceriler",
+    "texts": "Kendini tanıtma ve motivasyon",
+    "career": "Özet ve beceriler",
+    "cover": "Mektup",
+    "preview": "Önizleme ve indirme"
+  },
+  "form": {
+    "examples": "Örnekler (eklemek için dokunun, sonra düzenleyin):",
+    "year": "Yıl",
+    "month": "Ay",
+    "choose": "Seçin…",
+    "genderBlank": "Belirtilmedi",
+    "remove": "Kaldır",
+    "addSchool": "Okul ekle",
+    "addJob": "İş ekle",
+    "addLicense": "Belge ekle"
+  },
+  "fit": {
+    "lines": "Satır: {used} / {max}",
+    "ok": "Sığıyor",
+    "ng": "Çok uzun",
+    "rows": "Geçmiş tablosundaki satırlar",
+    "rowsOver": "Çok fazla satır. Adları kısaltın veya eski kayıtları silin.",
+    "pages": "Sayfa sayısı"
+  },
+  "issue": {
+    "required": "Zorunlu.",
+    "invalid": "Biçimi kontrol edin.",
+    "order": "Tarihleri kontrol edin: bitiş, başlangıçtan sonra olmalı.",
+    "overflow": "Kutuya sığmayacak kadar uzun ({detail}).",
+    "glyph": "Bu karakterler yazdırılamıyor: {detail}",
+    "kana": "Yalnızca hiragana veya katakana kullanın.",
+    "future": "Bu tarih gelecekte."
+  },
+  "f": {
+    "familyName": "Soyadı (姓)",
+    "givenName": "Ad (名)",
+    "familyKana": "Soyadı (kana, せい)",
+    "givenKana": "Ad (kana, めい)",
+    "birth": "Doğum tarihi",
+    "gender": "Cinsiyet (isteğe bağlı)",
+    "nationality": "Uyruk (国籍)",
+    "visaStatus": "Oturum statüsü (在留資格)",
+    "visaExpiry": "Kalış süresi bitişi",
+    "postal": "Posta kodu (〒)",
+    "phone": "Telefon",
+    "address": "Adres",
+    "addressKana": "Adres (kana ile)",
+    "email": "E-posta",
+    "station": "En yakın istasyon (最寄り駅)",
+    "commute": "Yolculuk süresi (dakika)",
+    "otherContact": "Farklı iletişim adresi",
+    "schoolName": "Okul adı",
+    "faculty": "Fakülte / bölüm",
+    "enrolled": "Başlangıç",
+    "graduated": "Bitiş",
+    "schoolStatus": "Sonuç",
+    "company": "Şirket adı",
+    "employment": "Çalışma türü",
+    "department": "Departman / pozisyon",
+    "jobStart": "Başlangıç",
+    "jobEnd": "Ayrılış",
+    "current": "Hâlâ burada çalışıyorum",
+    "leaveReason": "Ayrılma nedeni",
+    "business": "Şirketin faaliyet alanı",
+    "employees": "Çalışan sayısı",
+    "duties": "Ne yaptınız",
+    "licenseDate": "Tarih",
+    "licenseName": "Ehliyet / belge",
+    "specialty": "Uzmanlık alanı (専門分野)",
+    "languages": "Diller (語学)",
+    "pc": "Bilgisayar becerileri (PCスキル)",
+    "selfPR": "Kendini tanıtma (自己PR)",
+    "motivation": "Motivasyon (志望動機)",
+    "motivationJis": "Motivasyon, güçlü yönler, hobiler (志望の動機・特技など)",
+    "days": "Çalışabileceğiniz gün ve saatler",
+    "wishes": "Talepler (本人希望記入欄)",
+    "summary": "Kariyer özeti (職務要約)",
+    "careerSkills": "Kullanabileceğiniz beceriler (活かせる経験・知識)",
+    "coverCompany": "Şirket adı",
+    "coverDepartment": "Departman",
+    "coverRecipient": "İlgili kişi",
+    "coverBody": "Mektup metni",
+    "enclosures": "Ekli belgeler",
+    "docDate": "Belge tarihi",
+    "era": "Yıl biçimi",
+    "unknown": "Alan"
+  },
+  "h": {
+    "familyName": "Oturum kartındaki gibi. Katakana olabilir, örn. スミス.",
+    "givenName": "Oturum kartındaki gibi, örn. ジョン.",
+    "kana": "Hiragana okunuşu, örn. すみす.",
+    "birth": "Yaşınız sizin için hesaplanır.",
+    "gender": "Boş bırakabilirsiniz.",
+    "nationality": "Japonca, örn. アメリカ, ベトナム, ネパール.",
+    "visaStatus": "Oturum kartındaki gibi.",
+    "visaExpiry": "Oturum kartınızdaki bitiş tarihi.",
+    "postal": "7 hane, örn. 160-0022.",
+    "phone": "Açacağınız bir numara, örn. 090-1234-5678.",
+    "address": "Japonca, eyaletten (都道府県) başlayarak. Bina ve oda numarasını ekleyin.",
+    "addressKana": "Hiragana okunuşu. Rakamları atlayabilirsiniz.",
+    "email": "Basit ve profesyonel bir adres kullanın.",
+    "station": "Hat ve istasyon, örn. JR山手線 新宿駅.",
+    "commute": "Kapıdan kapıya, örn. 30.",
+    "otherContact": "Yalnızca başka bir yerden ulaşılmak istiyorsanız.",
+    "schools": "Lise ile başlayın. Lise Japonya'da değilse ve üniversite diplomanız varsa lise atlanabilir.",
+    "schoolName": "Resmî ad. Yabancı okullar katakana ile, örn. ハノイ大学.",
+    "faculty": "İsteğe bağlı, örn. 経済学部 経済学科.",
+    "graduated": "Mezuniyet veya beklenen mezuniyet.",
+    "jobs": "Tüm işler, en eskiden başlayarak. Yarı zamanlı işler isteğe bağlı.",
+    "jobsDetailed": "Her işi anlatın: şirket ne yapıyor ve siz ne yaptınız.",
+    "company": "Tam adı, örn. 株式会社サンプル.",
+    "department": "İsteğe bağlı, örn. 営業部 veya ホールスタッフ.",
+    "business": "Örn. 飲食店の運営, ソフトウェア開発.",
+    "duties": "Satır başına bir görev. Satırlara ・ ile başlayın.",
+    "licenses": "Resmî adı yazın ve 取得 veya 合格 ekleyin.",
+    "specialty": "Ne okudunuz veya neyde iyisiniz.",
+    "languages": "Her dil ve seviye, örn. 英語（ネイティブ）、日本語（N2）.",
+    "pc": "Yazılım ve araçlar, örn. Word, Excel.",
+    "selfPR": "Güçlü yönlerinizi 2–4 kısa cümleyle yazın.",
+    "motivation": "Neden bu şirket? 2–4 kısa cümle.",
+    "days": "Çalışabileceğiniz gün ve saatler.",
+    "wishes": "Özel bir isteğiniz yoksa 「貴社の規定に従います。」 olarak bırakın.",
+    "summary": "Kariyerinizi 2–3 cümleyle anlatın.",
+    "careerSkills": "Satır başına bir beceri. Satırlara ・ ile başlayın.",
+    "coverCompany": "Şirketin tam adı, örn. 株式会社サンプル.",
+    "coverRecipient": "Yalnızca ad. Boş bırakırsanız 採用ご担当者様 yazılır.",
+    "coverBody": "Standart, kibar bir metin zaten dolu.",
+    "enclosures": "Satır başına bir belge.",
+    "photo": "Son 3 ay içinde çekilmiş, düz arka plan, göğüsten yukarı. Kırpma 3:4 sabittir.",
+    "docDate": "Belgeleri gönderdiğiniz veya götürdüğünüz gün.",
+    "docDateDefault": "Boşsa bugün ({date}) yazılır."
+  },
+  "photo": {
+    "bad": "Bu görsel kullanılamadı. JPEG veya PNG deneyin.",
+    "saved": "Fotoğraf kaydedildi.",
+    "frame": "Fotoğraf kırpma alanı. Sürükleyin veya ok tuşlarıyla taşıyın.",
+    "zoom": "Yakınlaştır",
+    "dragHint": "Yüzünüzü ovalin içine alacak şekilde sürükleyin.",
+    "use": "Bu fotoğrafı kullan",
+    "current": "Fotoğrafınız",
+    "drop": "Fotoğraf",
+    "dropHint": "JPEG, PNG veya WebP.",
+    "browse": "Fotoğraf seç",
+    "tooLarge": "Bu dosya çok büyük."
+  },
+  "preview": {
+    "page": "Sayfa {n}",
+    "fix": "İndirmek için {n} öğeyi düzeltin",
+    "goFix": "Düzelt",
+    "ready": "Her şey sığıyor. İndirmeye hazır.",
+    "download": "PDF indir",
+    "loading": "PDF oluşturuluyor…",
+    "failed": "PDF oluşturulamadı. Bağlantınızı kontrol edip tekrar deneyin."
+  },
+  "next": {
+    "title": "Sonraki belge",
+    "desc": "Verileriniz zaten dolu."
+  },
+  "seo": {
+    "ogLocale": "tr_TR",
+    "home": {
+      "title": "Japonya Özgeçmişi Hazırlama | 履歴書 Oluştur | Rirekisho Maker",
+      "desc": "Ücretsiz Japon özgeçmişi (履歴書), kariyer geçmişi (職務経歴書) ve ön yazı (送付状) hazırlayın. Standart A4 PDF, kendi dilinizde rehber, kayıt yok."
+    },
+    "rirekisho": {
+      "title": "履歴書 Hazırlama – Ücretsiz Japon CV Şablonu (PDF)",
+      "desc": "Standart Japon 履歴書'sini çevrimiçi hazırlayın: JIS, yabancı aday veya yarı zamanlı stil. Fotoğraf kırpma, 和暦 desteği ve kusursuz A4 PDF."
+    },
+    "shokumu": {
+      "title": "職務経歴書 Hazırlama – Japon Kariyer Geçmişi (CV)",
+      "desc": "職務経歴書'nizi (Japon CV) örnek cümlelerle adım adım yazın. Özgeçmiş verileriniz yeniden kullanılır. Ücretsiz A4 PDF."
+    },
+    "soufujo": {
+      "title": "送付状 Hazırlama – Japonca Ön Yazı Şablonu",
+      "desc": "Başvuru belgeleriniz için standart iş formatında kibar bir Japonca ön yazı (送付状) hazırlayın. Ücretsiz A4 PDF."
+    }
+  }
+}

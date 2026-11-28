@@ -1,1 +1,322 @@
-{}
+{
+  "common": {
+    "close": "Chiudi"
+  },
+  "nav": {
+    "skip": "Vai al contenuto",
+    "language": "Lingua",
+    "breadcrumb": "Percorso di navigazione"
+  },
+  "data": {
+    "menu": "I miei dati",
+    "autosaved": "Salvato automaticamente in questo browser.",
+    "export": "Scarica i miei dati (JSON)",
+    "import": "Carica da JSON",
+    "signIn": "Accedi con Google",
+    "driveSave": "Salva su Google Drive",
+    "driveLoad": "Carica da Google Drive",
+    "signOut": "Esci",
+    "clear": "Cancella tutti i dati",
+    "clearConfirm": "Eliminare tutto ciò che hai inserito in questo browser?",
+    "cleared": "Tutti i dati sono stati cancellati.",
+    "loaded": "Dati caricati.",
+    "badFile": "Impossibile leggere questo file.",
+    "driveError": "Google Drive non ha risposto. Riprova.",
+    "driveSaved": "Salvato sul tuo Google Drive.",
+    "signedIn": "Accesso effettuato.",
+    "signedOut": "Disconnesso."
+  },
+  "privacy": {
+    "short": "I tuoi dati restano nel tuo browser o sul tuo Google Drive. Non abbiamo un server."
+  },
+  "home": {
+    "h1": "Crea gratis il tuo CV giapponese: 履歴書, 職務経歴書 e lettera di presentazione",
+    "lead": "Compila un breve modulo nella tua lingua. Ottieni un PDF giapponese corretto, nel formato standard.",
+    "cta": "Crea un 履歴書",
+    "docs": "Documenti"
+  },
+  "how": {
+    "title": "Come funziona",
+    "pick": {
+      "title": "Scegli un documento",
+      "text": "履歴書, 職務経歴書 o 送付状. Scegli lo stile adatto al tuo lavoro."
+    },
+    "fill": {
+      "title": "Compila un breve modulo",
+      "text": "Passo dopo passo, con un suggerimento per ogni campo e frasi di esempio."
+    },
+    "download": {
+      "title": "Scarica il PDF",
+      "text": "L'anteprima è il vero PDF. Stampalo o invialo via e-mail."
+    }
+  },
+  "feat": {
+    "title": "Perché Rirekisho Maker",
+    "standard": {
+      "title": "Standard giapponese",
+      "text": "Layout secondo il modello MHLW, carattere Mincho, A4, 西暦 o 和暦."
+    },
+    "fits": {
+      "title": "Ci sta sempre",
+      "text": "Ogni casella controlla la lunghezza in tempo reale, così il PDF non si rompe."
+    },
+    "private": {
+      "title": "Privato",
+      "text": "Nessun account, nessun server. I dati restano nel tuo browser."
+    }
+  },
+  "faq": {
+    "title": "Domande",
+    "what": {
+      "q": "Che cos'è un 履歴書?",
+      "a": "Un 履歴書 (rirekisho) è il modulo di CV standard in Giappone. La maggior parte delle aziende giapponesi lo richiede, spesso insieme a un 職務経歴書 (storia professionale)."
+    },
+    "free": {
+      "q": "È gratuito?",
+      "a": "Sì. Tutti i documenti e i download PDF sono gratuiti, senza registrazione."
+    },
+    "privacy": {
+      "q": "Dove vengono salvati i miei dati?",
+      "a": "Solo nel tuo browser. Puoi scaricarli come file JSON o salvarli sul tuo Google Drive. Noi non li riceviamo mai."
+    },
+    "photo": {
+      "q": "Posso aggiungere una foto?",
+      "a": "Sì. Carica una foto e ritagliala in 3:4. Viene stampata in 30 × 40 mm, la misura standard."
+    },
+    "era": {
+      "q": "Posso usare il calendario giapponese (和暦)?",
+      "a": "Sì. Passa da 西暦 (2025) a 和暦 (令和7) nell'ultimo passaggio. Le date vengono convertite automaticamente."
+    },
+    "language": {
+      "q": "Devo scrivere in giapponese?",
+      "a": "I documenti sono in giapponese. L'app spiega ogni campo nella tua lingua e offre semplici frasi di esempio in giapponese."
+    }
+  },
+  "doc": {
+    "rirekisho": {
+      "name": "CV giapponese",
+      "desc": "Il modulo di CV standard per qualsiasi lavoro in Giappone.",
+      "h1": "CV giapponese (履歴書)",
+      "lead": "Scegli uno stile, compila i passaggi e scarica un PDF A4 corretto."
+    },
+    "shokumu": {
+      "name": "Storia professionale",
+      "desc": "La tua esperienza lavorativa in dettaglio. Richiesta per la maggior parte dei lavori a tempo pieno.",
+      "h1": "Storia professionale (職務経歴書)",
+      "lead": "Descrivi ogni lavoro e le tue competenze. I dati del 履歴書 sono già compilati."
+    },
+    "soufujo": {
+      "name": "Lettera di presentazione",
+      "desc": "Una breve lettera commerciale da inviare insieme ai documenti.",
+      "h1": "Lettera di presentazione (送付状)",
+      "lead": "Una lettera cortese di una pagina nel formato commerciale giapponese standard."
+    }
+  },
+  "style": {
+    "title": "Scegli uno stile",
+    "label": "Stile del CV",
+    "jis": {
+      "name": "Standard (JIS)",
+      "when": "Da usare per la maggior parte dei lavori a tempo pieno."
+    },
+    "foreign": {
+      "name": "Per candidati stranieri",
+      "when": "Da usare se devi indicare visto, nazionalità e lingue."
+    },
+    "parttime": {
+      "name": "Part-time (アルバイト)",
+      "when": "Per lavori part-time. Una pagina, con gli orari di lavoro."
+    }
+  },
+  "step": {
+    "label": "Passaggi",
+    "complete": "fatto",
+    "error": "da correggere",
+    "nav": "Navigazione dei passaggi",
+    "back": "Indietro",
+    "next": "Avanti",
+    "toPreview": "Anteprima",
+    "person": "Dati personali",
+    "contact": "Contatti",
+    "photo": "Foto",
+    "schools": "Istruzione",
+    "jobs": "Esperienza lavorativa",
+    "licenses": "Titoli e competenze",
+    "texts": "Auto-PR e motivazione",
+    "career": "Riepilogo e competenze",
+    "cover": "Lettera",
+    "preview": "Anteprima e download"
+  },
+  "form": {
+    "examples": "Esempi (tocca per inserire, poi modifica):",
+    "year": "Anno",
+    "month": "Mese",
+    "choose": "Scegli…",
+    "genderBlank": "Non indicato",
+    "remove": "Rimuovi",
+    "addSchool": "Aggiungi scuola",
+    "addJob": "Aggiungi lavoro",
+    "addLicense": "Aggiungi qualifica"
+  },
+  "fit": {
+    "lines": "Righe: {used} / {max}",
+    "ok": "Ci sta",
+    "ng": "Troppo lungo",
+    "rows": "Righe nella tabella dello storico",
+    "rowsOver": "Troppe righe. Accorcia i nomi o rimuovi le voci più vecchie.",
+    "pages": "Numero di pagine"
+  },
+  "issue": {
+    "required": "Obbligatorio.",
+    "invalid": "Controlla il formato.",
+    "order": "Controlla le date: la fine deve essere dopo l'inizio.",
+    "overflow": "Troppo lungo per la casella ({detail}).",
+    "glyph": "Questi caratteri non possono essere stampati: {detail}",
+    "kana": "Usa solo hiragana o katakana.",
+    "future": "Questa data è nel futuro."
+  },
+  "f": {
+    "familyName": "Cognome (姓)",
+    "givenName": "Nome (名)",
+    "familyKana": "Cognome in kana (せい)",
+    "givenKana": "Nome in kana (めい)",
+    "birth": "Data di nascita",
+    "gender": "Genere (facoltativo)",
+    "nationality": "Nazionalità (国籍)",
+    "visaStatus": "Status di residenza (在留資格)",
+    "visaExpiry": "Soggiorno valido fino al",
+    "postal": "CAP (〒)",
+    "phone": "Telefono",
+    "address": "Indirizzo",
+    "addressKana": "Indirizzo in kana",
+    "email": "E-mail",
+    "station": "Stazione più vicina (最寄り駅)",
+    "commute": "Tragitto (minuti)",
+    "otherContact": "Indirizzo di contatto diverso",
+    "schoolName": "Nome della scuola",
+    "faculty": "Facoltà / corso",
+    "enrolled": "Ingresso",
+    "graduated": "Fine",
+    "schoolStatus": "Esito",
+    "company": "Nome dell'azienda",
+    "employment": "Tipo di impiego",
+    "department": "Reparto / posizione",
+    "jobStart": "Ingresso",
+    "jobEnd": "Uscita",
+    "current": "Lavoro ancora qui",
+    "leaveReason": "Motivo dell'uscita",
+    "business": "Attività dell'azienda",
+    "employees": "Numero di dipendenti",
+    "duties": "Cosa hai fatto",
+    "licenseDate": "Data",
+    "licenseName": "Patente / qualifica",
+    "specialty": "Campo di specializzazione (専門分野)",
+    "languages": "Lingue (語学)",
+    "pc": "Competenze informatiche (PCスキル)",
+    "selfPR": "Auto-PR (自己PR)",
+    "motivation": "Motivazione (志望動機)",
+    "motivationJis": "Motivazione, punti di forza, hobby (志望の動機・特技など)",
+    "days": "Giorni e orari disponibili",
+    "wishes": "Richieste (本人希望記入欄)",
+    "summary": "Riepilogo di carriera (職務要約)",
+    "careerSkills": "Competenze utili (活かせる経験・知識)",
+    "coverCompany": "Nome dell'azienda",
+    "coverDepartment": "Reparto",
+    "coverRecipient": "Persona di riferimento",
+    "coverBody": "Testo della lettera",
+    "enclosures": "Documenti allegati",
+    "docDate": "Data del documento",
+    "era": "Formato dell'anno",
+    "unknown": "Campo"
+  },
+  "h": {
+    "familyName": "Come sulla carta di soggiorno. Va bene il katakana, es. スミス.",
+    "givenName": "Come sulla carta di soggiorno, es. ジョン.",
+    "kana": "Lettura in hiragana, es. すみす.",
+    "birth": "La tua età viene calcolata per te.",
+    "gender": "Puoi lasciare vuoto.",
+    "nationality": "In giapponese, es. アメリカ, ベトナム, ネパール.",
+    "visaStatus": "Come sulla carta di soggiorno.",
+    "visaExpiry": "La data di scadenza sulla carta di soggiorno.",
+    "postal": "7 cifre, es. 160-0022.",
+    "phone": "Un numero a cui rispondi, es. 090-1234-5678.",
+    "address": "In giapponese, a partire dalla prefettura. Includi edificio e numero della stanza.",
+    "addressKana": "Lettura in hiragana. Puoi omettere i numeri.",
+    "email": "Usa un indirizzo semplice e professionale.",
+    "station": "Linea e stazione, es. JR山手線 新宿駅.",
+    "commute": "Porta a porta, es. 30.",
+    "otherContact": "Solo se vuoi essere contattato altrove.",
+    "schools": "Parti dalle superiori. Salta le superiori se non erano in Giappone e hai una laurea.",
+    "schoolName": "Nome ufficiale. Scuole straniere in katakana, es. ハノイ大学.",
+    "faculty": "Facoltativo, es. 経済学部 経済学科.",
+    "graduated": "Laurea o diploma, o data prevista.",
+    "jobs": "Tutti i lavori, dal più vecchio. I part-time sono facoltativi.",
+    "jobsDetailed": "Descrivi ogni lavoro: cosa fa l'azienda e cosa hai fatto tu.",
+    "company": "Nome completo, es. 株式会社サンプル.",
+    "department": "Facoltativo, es. 営業部 o ホールスタッフ.",
+    "business": "Es. 飲食店の運営, ソフトウェア開発.",
+    "duties": "Un compito per riga. Inizia le righe con ・",
+    "licenses": "Scrivi il nome ufficiale e aggiungi 取得 o 合格.",
+    "specialty": "Cosa hai studiato o in cosa sei bravo.",
+    "languages": "Ogni lingua e livello, es. 英語（ネイティブ）、日本語（N2）.",
+    "pc": "Software e strumenti, es. Word, Excel.",
+    "selfPR": "I tuoi punti di forza in 2–4 frasi brevi.",
+    "motivation": "Perché questa azienda? 2–4 frasi brevi.",
+    "days": "Giorni e orari in cui puoi lavorare.",
+    "wishes": "Se non hai richieste particolari, lascia 「貴社の規定に従います。」",
+    "summary": "La tua carriera in 2–3 frasi.",
+    "careerSkills": "Una competenza per riga. Inizia le righe con ・",
+    "coverCompany": "Nome completo dell'azienda, es. 株式会社サンプル.",
+    "coverRecipient": "Solo il nome. Lascia vuoto per scrivere 採用ご担当者様.",
+    "coverBody": "Un testo cortese standard è già compilato.",
+    "enclosures": "Un documento per riga.",
+    "photo": "Scattata negli ultimi 3 mesi, sfondo semplice, dal petto in su. Il ritaglio è fisso a 3:4.",
+    "docDate": "Il giorno in cui invii o consegni i documenti.",
+    "docDateDefault": "Se vuoto, oggi ({date})."
+  },
+  "photo": {
+    "bad": "Impossibile usare questa immagine. Prova un JPEG o PNG.",
+    "saved": "Foto salvata.",
+    "frame": "Area di ritaglio. Trascina o usa le frecce della tastiera per spostare.",
+    "zoom": "Zoom",
+    "dragHint": "Trascina per mettere il viso dentro l'ovale.",
+    "use": "Usa questa foto",
+    "current": "La tua foto",
+    "drop": "Foto",
+    "dropHint": "JPEG, PNG o WebP.",
+    "browse": "Scegli una foto",
+    "tooLarge": "Questo file è troppo grande."
+  },
+  "preview": {
+    "page": "Pagina {n}",
+    "fix": "Correggi {n} elemento/i per scaricare",
+    "goFix": "Correggi",
+    "ready": "Tutto ci sta. Pronto per il download.",
+    "download": "Scarica PDF",
+    "loading": "Creazione del PDF…",
+    "failed": "Impossibile creare il PDF. Controlla la connessione e riprova."
+  },
+  "next": {
+    "title": "Documento successivo",
+    "desc": "I tuoi dati sono già compilati."
+  },
+  "seo": {
+    "ogLocale": "it_IT",
+    "home": {
+      "title": "Crea CV Giapponese Gratis (履歴書) | Rirekisho Maker",
+      "desc": "Crea gratis un CV giapponese (履歴書), una storia professionale (職務経歴書) e una lettera di presentazione (送付状). PDF A4 standard, guida nella tua lingua."
+    },
+    "rirekisho": {
+      "title": "履歴書: modello di CV giapponese gratis (PDF) | Rirekisho Maker",
+      "desc": "Crea online un 履歴書 giapponese standard: stile JIS, per stranieri o part-time. Ritaglio foto, supporto 和暦 e PDF A4 perfetto."
+    },
+    "shokumu": {
+      "title": "職務経歴書: storia professionale giapponese | Rirekisho Maker",
+      "desc": "Scrivi il tuo 職務経歴書 (CV giapponese) passo dopo passo con frasi di esempio. Riutilizza i dati del 履歴書. PDF A4 gratuito."
+    },
+    "soufujo": {
+      "title": "送付状: lettera di presentazione giapponese | Rirekisho Maker",
+      "desc": "Crea una cortese lettera di presentazione giapponese (送付状) per i tuoi documenti di candidatura, in formato commerciale standard. PDF A4 gratuito."
+    }
+  }
+}
