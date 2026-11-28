@@ -1,1 +1,10 @@
-prompt.md
+prompt.mdnode_modules
+.nuxt
+.output
+.data
+dist
+.env
+.env.*
+.vercel
+.DS_Store
+*.log
