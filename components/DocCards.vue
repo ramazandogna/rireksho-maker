@@ -20,7 +20,7 @@ const items = computed(() => DOCS.filter((d) => d.kind !== props.exclude))
               <component :is="headingLevel ?? 'h2'" class="text-lg font-semibold text-ink">
                 <span lang="ja">{{ d.ja }}</span>
               </component>
-              <p class="text-sm font-medium text-primary">{{ t(`doc.${d.kind}.name`) }}</p>
+              <p v-if="t(`doc.${d.kind}.name`) !== d.ja" class="text-sm font-medium text-primary">{{ t(`doc.${d.kind}.name`) }}</p>
               <p class="mt-1 text-sm text-ink-soft">{{ t(`doc.${d.kind}.desc`) }}</p>
             </div>
           </div>

@@ -37,7 +37,7 @@ useHead(() => ({
     </nav>
     <h1 class="mt-2 text-2xl font-bold tracking-tight text-ink sm:text-3xl">
       <span lang="ja">{{ doc.ja }}</span>
-      <span class="ms-2 text-lg font-medium text-ink-soft sm:text-xl">{{ t(`doc.${kind}.h1`) }}</span>
+      <span v-if="t(`doc.${kind}.h1`) !== doc.ja" class="ms-2 text-lg font-medium text-ink-soft sm:text-xl">{{ t(`doc.${kind}.h1`) }}</span>
     </h1>
     <p class="mt-2 max-w-2xl text-ink-soft">{{ t(`doc.${kind}.lead`) }}</p>
     <div class="mt-6">
