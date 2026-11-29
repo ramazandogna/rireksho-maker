@@ -156,6 +156,7 @@
     "remove": "删除",
     "addSchool": "添加学校",
     "addJob": "添加工作",
+    "addJobEvent": "添加一行",
     "addLicense": "添加资格"
   },
   "fit": {
@@ -203,6 +204,8 @@
     "department": "部门 / 职位",
     "jobStart": "入职",
     "jobEnd": "离职",
+    "eventDate": "日期",
+    "eventText": "补充内容（例如：转为正式员工）",
     "current": "目前在职",
     "leaveReason": "离职原因",
     "business": "公司业务",

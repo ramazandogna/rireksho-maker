@@ -19,6 +19,7 @@ const TOP: Record<string, string> = {
 export function fieldLabel(path: string): { key: string; n?: number } {
   if (TOP[path]) return { key: TOP[path]! }
   const [a, b, c] = path.split('.')
+  if (a === 'jobs' && c === 'events') return { key: 'f.eventText', n: Number(b) + 1 }
   if (a === 'person' && b) return { key: `f.${PERSON[b] ?? b}` }
   if (a && ITEM[a] && b != null && c) return { key: `f.${ITEM[a]![c] ?? c}`, n: Number(b) + 1 }
   return { key: TOP[a ?? ''] ?? 'f.unknown' }

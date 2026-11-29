@@ -156,6 +156,7 @@
     "remove": "Rimuovi",
     "addSchool": "Aggiungi scuola",
     "addJob": "Aggiungi lavoro",
+    "addJobEvent": "Aggiungi riga",
     "addLicense": "Aggiungi qualifica"
   },
   "fit": {
@@ -203,6 +204,8 @@
     "department": "Reparto / posizione",
     "jobStart": "Ingresso",
     "jobEnd": "Uscita",
+    "eventDate": "Data",
+    "eventText": "Riga aggiuntiva (es. assunzione a tempo indeterminato)",
     "current": "Lavoro ancora qui",
     "leaveReason": "Motivo dell'uscita",
     "business": "Attività dell'azienda",

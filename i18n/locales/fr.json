@@ -156,6 +156,7 @@
     "remove": "Supprimer",
     "addSchool": "Ajouter une école",
     "addJob": "Ajouter un emploi",
+    "addJobEvent": "Ajouter une ligne",
     "addLicense": "Ajouter une qualification"
   },
   "fit": {
@@ -203,6 +204,8 @@
     "department": "Service / poste",
     "jobStart": "Arrivée",
     "jobEnd": "Départ",
+    "eventDate": "Date",
+    "eventText": "Ligne supplémentaire (ex. passage en CDI)",
     "current": "Je travaille toujours ici",
     "leaveReason": "Raison du départ",
     "business": "Activité de l'entreprise",

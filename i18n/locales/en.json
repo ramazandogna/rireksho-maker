@@ -156,6 +156,7 @@
     "remove": "Remove",
     "addSchool": "Add school",
     "addJob": "Add job",
+    "addJobEvent": "Add extra line",
     "addLicense": "Add license"
   },
   "fit": {
@@ -203,6 +204,8 @@
     "department": "Department / position",
     "jobStart": "Joined",
     "jobEnd": "Left",
+    "eventDate": "Date",
+    "eventText": "Extra line (e.g. promoted to full-time)",
     "current": "I still work here",
     "leaveReason": "Reason for leaving",
     "business": "Business of the company",

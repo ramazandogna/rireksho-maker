@@ -156,6 +156,7 @@
     "remove": "削除",
     "addSchool": "学歴を追加",
     "addJob": "職歴を追加",
+    "addJobEvent": "職歴の行を追加",
     "addLicense": "資格を追加"
   },
   "fit": {
@@ -203,6 +204,8 @@
     "department": "部署・役職",
     "jobStart": "入社",
     "jobEnd": "退社",
+    "eventDate": "日付",
+    "eventText": "職歴の内容（例：同社 正社員登用）",
     "current": "現在も勤務中",
     "leaveReason": "退職理由",
     "business": "事業内容",

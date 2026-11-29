@@ -28,6 +28,9 @@ export function historyRows(p: Profile): HistoryRow[] {
     const kind = j.employment === '正社員' ? '' : `（${j.employment}）`
     rows.push({ date: j.start, text: `${j.company.trim()}　入社${kind}`, align: 'left' })
     if (j.department.trim()) rows.push({ date: null, text: `　${j.department.trim()}`, align: 'left' })
+    for (const ev of j.events) {
+      if (ev.text.trim()) rows.push({ date: ev.date.y ? ev.date : null, text: `　${ev.text.trim()}`, align: 'left' })
+    }
     if (!j.current) rows.push({ date: j.end, text: j.leaveReason, align: 'left' })
   }
   if (jobs.some((j) => j.current)) rows.push({ date: null, text: '現在に至る', align: 'left' })

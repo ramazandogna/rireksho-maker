@@ -156,6 +156,7 @@
     "remove": "Kaldır",
     "addSchool": "Okul ekle",
     "addJob": "İş ekle",
+    "addJobEvent": "Ek satır ekle",
     "addLicense": "Belge ekle"
   },
   "fit": {
@@ -203,6 +204,8 @@
     "department": "Departman / pozisyon",
     "jobStart": "Başlangıç",
     "jobEnd": "Ayrılış",
+    "eventDate": "Tarih",
+    "eventText": "Ek satır (örn. tam zamanlıya geçiş)",
     "current": "Hâlâ burada çalışıyorum",
     "leaveReason": "Ayrılma nedeni",
     "business": "Şirketin faaliyet alanı",

@@ -156,6 +156,7 @@
     "remove": "삭제",
     "addSchool": "학교 추가",
     "addJob": "직장 추가",
+    "addJobEvent": "줄 추가",
     "addLicense": "자격 추가"
   },
   "fit": {
@@ -203,6 +204,8 @@
     "department": "부서 / 직책",
     "jobStart": "입사",
     "jobEnd": "퇴사",
+    "eventDate": "날짜",
+    "eventText": "추가 내용 (예: 정규직 전환)",
     "current": "현재 근무 중",
     "leaveReason": "퇴사 사유",
     "business": "회사의 사업 내용",
