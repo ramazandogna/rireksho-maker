@@ -104,6 +104,8 @@ export interface BoxSpec {
   widthMm: number
   sizePt: number
   maxLines: number
+  /** Smallest font size (pt) the box may shrink to before lines are dropped. */
+  minPt?: number
 }
 
 export const PT_TO_MM = 25.4 / 72
@@ -111,19 +113,26 @@ export const PT_TO_MM = 25.4 / 72
 export interface FitResult {
   lines: string[]
   used: number
+  /** Line capacity at sizePt. */
   max: number
+  /** Font size used (shrunk when box.minPt allows). */
+  sizePt: number
   fits: boolean
   missing: string[]
 }
 
 export function fitBox(text: string, box: BoxSpec, m: Metrics): FitResult {
-  const maxEm = box.widthMm / (box.sizePt * PT_TO_MM)
-  const lines = text.trim() ? wrapText(text.trimEnd(), maxEm, m) : []
-  return {
-    lines,
-    used: lines.length,
-    max: box.maxLines,
-    fits: lines.length <= box.maxLines,
-    missing: missingGlyphs(text, m),
+  const body = text.trim() ? text.trimEnd() : ''
+  const at = (sizePt: number) => {
+    const max = Math.floor(box.maxLines * box.sizePt / sizePt + 1e-6)
+    const lines = body ? wrapText(body, box.widthMm / (sizePt * PT_TO_MM), m) : []
+    return { lines, used: lines.length, max, sizePt, fits: lines.length <= max, missing: missingGlyphs(text, m) }
   }
+  let r = at(box.sizePt)
+  if (r.fits || box.minPt === undefined) return r
+  for (let s = box.sizePt - 0.5; s >= box.minPt - 1e-6; s -= 0.5) {
+    r = at(s)
+    if (r.fits) return r
+  }
+  return r
 }

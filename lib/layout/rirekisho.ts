@@ -87,6 +87,7 @@ const textBox = (h: number): BoxSpec => ({
   widthMm: CW - TEXT_PAD * 2,
   sizePt: SZ.para,
   maxLines: linesFor(h - 7.5, PARA_LH),
+  minPt: 7,
 })
 
 const rowTextWidth = CW - YEAR_W - MONTH_W - 4
@@ -371,14 +372,16 @@ function skillsBlock(pg: Page, y: number, ctx: Ctx): void {
   const h = SKILL_ROWS.length * SKILL_H
   pg.rect(X0, y, CW, h)
   pg.vline(X0 + SKILL_LABEL_W, y, y + h)
-  const box: BoxSpec = { widthMm: CW - SKILL_LABEL_W - 4, sizePt: 9, maxLines: 2 }
+  const box: BoxSpec = { widthMm: CW - SKILL_LABEL_W - 4, sizePt: 9, maxLines: 2, minPt: 7 }
   SKILL_ROWS.forEach((s, i) => {
     const top = y + i * SKILL_H
     if (i > 0) pg.hline(X0, X1, top)
     pg.textMid(s.label, X0 + SKILL_LABEL_W / 2, top, SKILL_H, 8, 'center')
-    const lines = fit(pg, ctx, getField(ctx.p, s.field), s.field, box)
-    const lh = 4.2
-    const first = top + SKILL_H / 2 + 9 * PT_TO_MM * 0.36 - ((lines.length - 1) * lh) / 2
-    lines.forEach((ln, j) => pg.text(ln, X0 + SKILL_LABEL_W + 2, first + j * lh, 9))
+    const r = pg.fit(getField(ctx.p, s.field), box)
+    if (!r.fits) ctx.issues.push({ field: s.field, used: r.used, max: r.max })
+    const lines = r.lines.slice(0, r.max)
+    const lh = 4.2 * (r.sizePt / 9)
+    const first = top + SKILL_H / 2 + r.sizePt * PT_TO_MM * 0.36 - ((lines.length - 1) * lh) / 2
+    lines.forEach((ln, j) => pg.text(ln, X0 + SKILL_LABEL_W + 2, first + j * lh, r.sizePt))
   })
 }

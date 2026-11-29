@@ -1,4 +1,4 @@
-import { PT_TO_MM, fitBox, textWidth, wrapText, type BoxSpec, type Metrics } from '../text'
+import { PT_TO_MM, fitBox, textWidth, wrapText, type BoxSpec, type FitResult, type Metrics } from '../text'
 
 /**
  * A document is laid out into plain drawing operations (mm, origin top-left,
@@ -99,8 +99,13 @@ export class Page {
   ): number {
     const r = fitBox(s, box, this.m)
     if (!r.fits) issues.push({ field, used: r.used, max: r.max })
-    r.lines.slice(0, box.maxLines).forEach((ln, i) => this.text(ln, x, firstBaseline + i * lineH, box.sizePt))
+    const k = r.sizePt / box.sizePt
+    r.lines.slice(0, r.max).forEach((ln, i) => this.text(ln, x, firstBaseline + i * lineH * k, r.sizePt))
     return r.used
+  }
+
+  fit(s: string, box: BoxSpec): FitResult {
+    return fitBox(s, box, this.m)
   }
 
   wrap(s: string, widthMm: number, size: number): string[] {
