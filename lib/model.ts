@@ -30,6 +30,7 @@ export const School = z.object({
 })
 export type School = z.infer<typeof School>
 
+export const MAX_JOB_EVENTS = 8
 export const JobEvent = z.object({ id: str(40), date: YearMonth, text: str(60) })
 export type JobEvent = z.infer<typeof JobEvent>
 
@@ -45,7 +46,7 @@ export const Job = z.object({
   business: str(80),
   employees: str(20),
   duties: str(1200),
-  events: z.array(JobEvent).max(6).catch([]),
+  events: z.array(JobEvent).catch([]).transform((a) => a.slice(0, MAX_JOB_EVENTS)),
 })
 export type Job = z.infer<typeof Job>
 

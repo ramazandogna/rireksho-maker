@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { BaseButton, BaseCard, BaseSelect, BaseSwitch } from 'rei-kit'
 import { Plus, Trash2 } from 'lucide-vue-next'
-import { EMPLOYMENT, LEAVE_REASON, newJob, newJobEvent } from '~/lib/model'
+import { EMPLOYMENT, LEAVE_REASON, newJob, newJobEvent, MAX_JOB_EVENTS } from '~/lib/model'
 
 const props = defineProps<{ detailed?: boolean }>()
 const { t } = useI18n()
@@ -54,7 +54,7 @@ function remove(i: number) {
                 <Trash2 class="size-4" aria-hidden="true" /><span class="sr-only">{{ t('form.remove') }}</span>
               </BaseButton>
             </div>
-            <BaseButton v-if="j.events.length < 6" variant="quiet" size="sm" @click="addEvent(i)">
+            <BaseButton v-if="j.events.length < MAX_JOB_EVENTS" variant="quiet" size="sm" @click="addEvent(i)">
               <Plus class="size-4" aria-hidden="true" /> {{ t('form.addJobEvent') }}
             </BaseButton>
           </div>
