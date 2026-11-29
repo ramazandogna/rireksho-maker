@@ -93,8 +93,8 @@ export const Profile = z.object({
     .object({ days: str(200), commute: str(20) })
     .catch({ days: '', commute: '' }),
   career: z
-    .object({ summary: str(600), skills: str(800), selfPR: str(1500) })
-    .catch({ summary: '', skills: '', selfPR: '' }),
+    .object({ summary: str(600), skills: str(800), projects: str(1200), selfPR: str(1500) })
+    .catch({ summary: '', skills: '', projects: '', selfPR: '' }),
   cover: z
     .object({
       company: str(60),
@@ -153,7 +153,7 @@ export function emptyProfile(): Profile {
     motivation: '',
     wishes: '貴社の規定に従います。',
     partTime: { days: '', commute: '' },
-    career: { summary: '', skills: '', selfPR: '' },
+    career: { summary: '', skills: '', projects: '', selfPR: '' },
     cover: {
       company: '',
       department: '',

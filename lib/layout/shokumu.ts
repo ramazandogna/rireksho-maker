@@ -22,6 +22,7 @@ const PAD = 3
 export const SHOKUMU_BOXES: Record<string, BoxSpec> = {
   'career.summary': { widthMm: CW, sizePt: SZ, maxLines: 8 },
   'career.skills': { widthMm: CW, sizePt: SZ, maxLines: 12 },
+  'career.projects': { widthMm: CW, sizePt: SZ, maxLines: 12 },
   'career.selfPR': { widthMm: CW, sizePt: SZ, maxLines: 16 },
   duties: { widthMm: CW - PAD * 2, sizePt: SZ, maxLines: 22 },
   business: { widthMm: CW - PAD * 2 - 60, sizePt: 9, maxLines: 1 },
@@ -133,6 +134,12 @@ export function layoutShokumu(p: Profile, m: Metrics): DocLayout {
   if (jobs.length) {
     heading(f, '職務経歴')
     for (const { j, i } of jobs) jobBlock(f, j, i, p, m, issues)
+  }
+
+  const projects = fitted(p.career.projects, SHOKUMU_BOXES['career.projects']!, 'career.projects', m, issues)
+  if (projects.length) {
+    heading(f, '個人開発・ポートフォリオ')
+    paragraph(f, projects)
   }
 
   const skills = fitted(p.career.skills, SHOKUMU_BOXES['career.skills']!, 'career.skills', m, issues)

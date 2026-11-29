@@ -10,7 +10,7 @@ const ITEM: Record<string, Record<string, string>> = {
 const TOP: Record<string, string> = {
   history: 'fit.rows', licenses: 'f.licenseName', schools: 'f.schoolName', jobs: 'f.company', pages: 'fit.pages',
   docDate: 'f.docDate', motivation: 'f.motivation', selfPR: 'f.selfPR', wishes: 'f.wishes',
-  'partTime.days': 'f.days', 'partTime.commute': 'f.commute', 'career.summary': 'f.summary', 'career.skills': 'f.careerSkills',
+  'partTime.days': 'f.days', 'partTime.commute': 'f.commute', 'career.summary': 'f.summary', 'career.skills': 'f.careerSkills', 'career.projects': 'f.careerProjects',
   'career.selfPR': 'f.selfPR', 'skills.specialty': 'f.specialty', 'skills.languages': 'f.languages', 'skills.pc': 'f.pc',
   'cover.company': 'f.coverCompany', 'cover.department': 'f.coverDepartment', 'cover.recipient': 'f.coverRecipient',
   'cover.body': 'f.coverBody', 'cover.enclosures': 'f.enclosures',

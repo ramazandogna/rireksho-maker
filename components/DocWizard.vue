@@ -38,6 +38,7 @@ const textItems = computed(() => {
     return [
       { path: 'career.summary', label: 'f.summary', hint: 'h.summary', rows: 4 },
       { path: 'career.skills', label: 'f.careerSkills', hint: 'h.careerSkills', rows: 5 },
+      { path: 'career.projects', label: 'f.careerProjects', hint: 'h.careerProjects', rows: 5 },
       { path: 'career.selfPR', label: 'f.selfPR', hint: 'h.selfPR', rows: 6 },
     ]
   const f = fields.value
