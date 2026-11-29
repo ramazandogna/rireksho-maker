@@ -11,3 +11,4 @@ dist
 *.log
 public/sitemap.xml
 public/robots.txt
+assets/docs
