@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { BaseButton, BaseStepper } from 'rei-kit'
-import { ArrowLeft, ArrowRight } from 'lucide-vue-next'
+import { ArrowLeft, ArrowRight, ChevronDown } from 'lucide-vue-next'
 import type { DocKind } from '~/lib/model'
 import { styleFields } from '~/lib/layout/rirekisho'
 import { stepOf, stepsFor, type StepKey } from '~/lib/steps'
@@ -55,7 +55,14 @@ const top = ref<HTMLElement | null>(null)
 function go(k: StepKey) {
   current.value = k
   if (k === 'preview') showAll.value = true
-  nextTick(() => top.value?.scrollIntoView({ behavior: 'smooth', block: 'start' }))
+  nextTick(() => {
+    const el = top.value
+    if (!el) return
+    // Bring the new step into view unless it is already right under the header.
+    const y = el.getBoundingClientRect().top
+    if (y < 64 || y > 96) el.scrollIntoView({ behavior: 'smooth', block: 'start' })
+    el.querySelector<HTMLElement>('h2')?.focus({ preventScroll: true })
+  })
 }
 function next() {
   const k = steps.value[index.value + 1]
@@ -69,7 +76,32 @@ function back() {
 
 <template>
   <section ref="top" class="scroll-mt-20 space-y-6" :aria-label="t(`doc.${kind}.name`)">
-    <div class="overflow-x-auto pb-1">
+    <!-- Mobile: compact progress + jump menu (the full stepper cannot fit 8 labels on a phone). -->
+    <div class="space-y-2 md:hidden">
+      <div class="flex gap-1" aria-hidden="true">
+        <span
+          v-for="(s, i) in steps"
+          :key="s"
+          class="h-1.5 flex-1 rounded-full transition-colors"
+          :class="flagged.has(s) ? 'bg-negative' : i <= index ? 'bg-primary' : 'bg-hair'"
+        />
+      </div>
+      <label class="relative block">
+        <span class="sr-only">{{ t('step.label') }}</span>
+        <select
+          :value="current"
+          class="w-full appearance-none rounded-lg border border-hair bg-surface py-2.5 ps-3 pe-9 text-sm font-medium text-ink focus-visible:outline-2 focus-visible:outline-primary"
+          @change="go(($event.target as HTMLSelectElement).value as StepKey)"
+        >
+          <option v-for="(s, i) in steps" :key="s" :value="s">
+            {{ i + 1 }} / {{ steps.length }} · {{ t(`step.${s}`) }}{{ flagged.has(s) ? ` (${t('step.error')})` : '' }}
+          </option>
+        </select>
+        <ChevronDown class="pointer-events-none absolute end-3 top-1/2 size-4 -translate-y-1/2 text-ink-soft" aria-hidden="true" />
+      </label>
+    </div>
+
+    <div class="hidden overflow-x-auto pb-1 md:block">
       <BaseStepper
         :model-value="current"
         :steps="stepperSteps"
@@ -80,7 +112,7 @@ function back() {
       />
     </div>
 
-    <h2 class="text-xl font-semibold text-ink">{{ t(`step.${current}`) }}</h2>
+    <h2 tabindex="-1" class="text-xl font-semibold text-ink outline-none">{{ t(`step.${current}`) }}</h2>
 
     <Transition name="step" mode="out-in">
       <div :key="current">
@@ -99,7 +131,8 @@ function back() {
       </div>
     </Transition>
 
-    <nav class="flex items-center justify-between gap-3 border-t border-hair pt-4" :aria-label="t('step.nav')">
+    <nav
+      class="sticky bottom-0 z-20 -mx-4 flex items-center justify-between gap-3 border-t border-hair bg-canvas/95 px-4 py-3 backdrop-blur pb-[max(0.75rem,env(safe-area-inset-bottom))] sm:static sm:mx-0 sm:bg-transparent sm:px-0 sm:pt-4 sm:pb-0 sm:backdrop-blur-none" :aria-label="t('step.nav')">
       <BaseButton variant="ghost" :disabled="index === 0" @click="back">
         <ArrowLeft class="size-4" aria-hidden="true" /> {{ t('step.back') }}
       </BaseButton>

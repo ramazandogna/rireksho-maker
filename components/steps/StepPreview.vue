@@ -86,14 +86,16 @@ function download() {
 
 <template>
   <div class="space-y-6">
-    <div class="grid gap-4 sm:grid-cols-2 sm:items-end">
-      <FieldDate path="docDate" :label="t('f.docDate')" :hint="t('h.docDate')" />
+    <div class="grid gap-4 sm:grid-cols-2 sm:items-start">
+      <div>
+        <FieldDate path="docDate" :label="t('f.docDate')" :hint="t('h.docDate')" />
+        <p v-if="!profile.docDate" class="mt-1 text-xs text-ink-soft">{{ t('h.docDateDefault', { date: todayISO() }) }}</p>
+      </div>
       <div>
         <p class="mb-1.5 text-sm font-medium text-ink">{{ t('f.era') }}</p>
         <SegmentedControl v-model="profile.era" :options="eraOptions" :aria-label="t('f.era')" />
       </div>
     </div>
-    <p v-if="!profile.docDate" class="-mt-3 text-xs text-ink-soft">{{ t('h.docDateDefault', { date: todayISO() }) }}</p>
 
     <BaseAlert v-if="issues.length" tone="warning">
       <template #title>{{ t('preview.fix', { n: issues.length }) }}</template>
@@ -110,7 +112,7 @@ function download() {
       <template #title>{{ t('preview.ready') }}</template>
     </BaseAlert>
 
-    <div class="sticky top-2 z-10 flex justify-center">
+    <div class="sticky top-16 z-10 flex justify-center">
       <BaseButton size="lg" :disabled="!canDownload" :loading="rendering" class="shadow-(--shadow-raised)" @click="download">
         <Download class="size-5" aria-hidden="true" /> {{ t('preview.download') }}
       </BaseButton>
